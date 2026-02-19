@@ -1,0 +1,57 @@
+{
+  "name": "figma-api-tools",
+  "version": "0.1.0",
+  "description": "CLI for Figma API: extract design specs, variables, and convert to Design Tokens Format Module 2025.10",
+  "type": "module",
+  "bin": {
+    "figma-tokens": "./dist/cli.js"
+  },
+  "scripts": {
+    "prepare": "husky",
+    "build": "tsup",
+    "dev": "tsx src/cli.ts",
+    "start": "node dist/cli.js",
+    "figma-tokens": "node dist/cli.js",
+    "typecheck": "tsc --noEmit",
+    "test": "vitest run",
+    "lint": "biome check src",
+    "format": "biome format --write src",
+    "check:fix": "biome check --write src"
+  },
+  "keywords": [
+    "figma",
+    "design-tokens",
+    "dtcg",
+    "cli"
+  ],
+  "license": "MIT",
+  "engines": {
+    "node": ">=18"
+  },
+  "dependencies": {
+    "@design-sdk/figma-remote-api": "^0.1.0",
+    "@design-sdk/figma-remote-types": "^0.1.0",
+    "cli-progress": "^3.12.0",
+    "commander": "^14.0.3",
+    "consola": "^3.4.2",
+    "dotenv": "^17.3.1",
+    "open": "^11.0.0",
+    "ora": "^9.3.0",
+    "p-limit": "^7.3.0",
+    "picocolors": "^1.1.1",
+    "zod": "^4.3.6"
+  },
+  "devDependencies": {
+    "@biomejs/biome": "^2.4.2",
+    "@types/node": "^25.3.0",
+    "husky": "^9.1.7",
+    "lint-staged": "^16.2.7",
+    "tsup": "^8.5.1",
+    "tsx": "^4.21.0",
+    "typescript": "^5.9.3",
+    "vitest": "^4.0.18"
+  },
+  "lint-staged": {
+    "*.{ts,tsx,json}": "biome check --write"
+  }
+}

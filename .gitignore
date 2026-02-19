@@ -1,0 +1,28 @@
+# Dependencies and build
+node_modules/
+dist/
+*.tsbuildinfo
+.pnpm-store/
+
+# Environment and secrets
+.env
+.env.local
+.env.*.local
+
+# Figma cache and output
+.figma-cache
+.figma-cache/
+output/
+tokens.json
+resolver.json
+
+# Logs and OS
+*.log
+.DS_Store
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+
